@@ -1,0 +1,1038 @@
+@charset "utf-8";
+
+/* ===================================================
+   オールオン4・オールオン6（改修版・確認用）追加分
+   all-on-4-all-on-6.css の後に読み込む差分CSS
+   =================================================== */
+
+/* =================================
+   All-on-4・All-on-6｜2026-11リライトで追加したセクション
+   既存セクションと同じ余白リズム（PC: 20px 6.5% 100px／lead 958px／list 1042px）を踏襲
+================================= */
+
+/* ---------------------------------
+   新規セクション共通の枠と余白
+--------------------------------- */
+#all-on-4-6-nav,
+#all-on-4-6-worry,
+#all-on-4-6-counts,
+#all-on-4-6-reasons,
+#all-on-4-6-cta-mid,
+#all-on-4-6-cta-mid2,
+#all-on-4-6-refused,
+#all-on-4-6-flow,
+#all-on-4-6-guarantee {
+    padding: 20px 6.5% 100px 6.5%;
+    background: var(--lower-black-back);
+    box-sizing: border-box;
+}
+
+#all-on-4-6-worry .lower-section-h2,
+#all-on-4-6-counts .lower-section-h2,
+#all-on-4-6-reasons .lower-section-h2,
+#all-on-4-6-cta-mid .lower-section-h2,
+#all-on-4-6-cta-mid2 .lower-section-h2,
+#all-on-4-6-refused .lower-section-h2,
+#all-on-4-6-flow .lower-section-h2,
+#all-on-4-6-guarantee .lower-section-h2 {
+    margin: 0 auto;
+}
+
+.all-on-4-6-worry__lead,
+.all-on-4-6-counts__lead,
+.all-on-4-6-reasons__lead,
+.all-on-4-6-refused__lead,
+.all-on-4-6-flow__lead,
+.all-on-4-6-guarantee__lead,
+.all-on-4-6-cases__lead {
+    width: 100%;
+    max-width: 958px;
+    margin: 75px auto 0;
+}
+
+.all-on-4-6-worry__lead p,
+.all-on-4-6-counts__lead p,
+.all-on-4-6-reasons__lead p,
+.all-on-4-6-refused__lead p,
+.all-on-4-6-flow__lead p,
+.all-on-4-6-guarantee__lead p,
+.all-on-4-6-cases__lead p {
+    margin: 0;
+    color: var(--lower-white);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.all-on-4-6-counts__list,
+.all-on-4-6-refused__list,
+.all-on-4-6-guarantee__list {
+    width: 100%;
+    max-width: 1042px;
+    margin: 55px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.all-on-4-6-counts__item,
+.all-on-4-6-refused__item,
+.all-on-4-6-guarantee__item {
+    width: 100%;
+    padding: 24px 20px 20px;
+    background: var(--lower-gray);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.all-on-4-6-counts__text,
+.all-on-4-6-refused__text,
+.all-on-4-6-guarantee__text,
+.all-on-4-6-worry__text,
+.all-on-4-6-reasons__text,
+.all-on-4-6-types__pointsText {
+    margin: 28px 2% 0;
+    color: var(--lower-black);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* =================================
+   ページ内目次
+================================= */
+#all-on-4-6-nav {
+    padding-top: 0;
+    padding-bottom: 60px;
+}
+
+.all-on-4-6-nav__title {
+    width: 100%;
+    max-width: 1042px;
+    margin: 0 auto;
+    color: var(--lower-white);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.all-on-4-6-nav__nav {
+    width: 100%;
+    max-width: 1042px;
+    margin: 24px auto 0;
+    padding: 24px 28px;
+    background: #FFFEFE;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.all-on-4-6-nav__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.all-on-4-6-nav__item {
+    border-bottom: 1px solid #ECEAE5;
+}
+
+.all-on-4-6-nav__item a {
+    position: relative;
+    display: block;
+    padding: 14px 24px 14px 18px;
+    color: var(--lower-gold);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.all-on-4-6-nav__item a::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 4px;
+    height: 16px;
+    transform: translateY(-50%);
+    background: var(--lower-yellow);
+}
+
+.all-on-4-6-nav__item a::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    width: 7px;
+    height: 7px;
+    border-top: 2px solid var(--lower-yellow);
+    border-right: 2px solid var(--lower-yellow);
+    transform: translateY(-50%) rotate(45deg);
+    transition: right 0.2s ease;
+}
+
+.all-on-4-6-nav__item a:hover {
+    color: var(--lower-yellow);
+}
+
+.all-on-4-6-nav__item a:hover::after {
+    right: 2px;
+}
+
+/* =================================
+   このようなお悩みはありませんか
+================================= */
+.all-on-4-6-worry__list {
+    width: 100%;
+    max-width: 1042px;
+    margin: 55px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.all-on-4-6-worry__item {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 20px 20px;
+    background: #FFFEFE;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.all-on-4-6-worry__text {
+    flex: 1;
+    font-size: 18px;
+}
+
+#all-on-4-6-worry .button {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#all-on-4-6-worry .btn__link {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.8rem 3.4rem 0.8rem 1.8rem;
+    font-size: 17px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+#all-on-4-6-worry .btn__link::after {
+    right: 1.3rem;
+}
+
+#all-on-4-6-worry .btn__link:hover::after {
+    right: 0.9rem;
+}
+
+/* =================================
+   オールオン4・6とは｜手術当日に仮歯が入ります
+================================= */
+.all-on-4-6-types__points {
+    width: 100%;
+    max-width: 1042px;
+    margin: 50px auto 0;
+    padding: 24px 20px 20px;
+    background: #FFFEFE;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+/* =================================
+   表（本数の比較・治療法の比較・費用）
+================================= */
+.all-on-4-6-counts__tableWrap,
+.all-on-4-6-comparison__tableWrap,
+.all-on-4-6-cost-period__tableWrap {
+    width: 100%;
+    max-width: 1042px;
+    margin: 55px auto 0;
+    padding: 20px;
+    background: #FFFEFE;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.all-on-4-6-cost-period__tableWrap + .all-on-4-6-cost-period__tableWrap {
+    margin-top: 30px;
+}
+
+.all-on-4-6-counts__table,
+.all-on-4-6-comparison__table,
+.all-on-4-6-cost-period__table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    color: var(--lower-black);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.all-on-4-6-cost-period__caption {
+    padding: 0 0 14px;
+    color: var(--lower-gold);
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.all-on-4-6-counts__table th,
+.all-on-4-6-counts__table td,
+.all-on-4-6-comparison__table th,
+.all-on-4-6-comparison__table td,
+.all-on-4-6-cost-period__table th,
+.all-on-4-6-cost-period__table td {
+    padding: 14px 16px;
+    border: 1px solid #ECEAE5;
+    vertical-align: middle;
+}
+
+.all-on-4-6-counts__table thead th,
+.all-on-4-6-comparison__table thead th {
+    background: #ECEAE5;
+    color: var(--lower-gold);
+    font-weight: 600;
+    text-align: center;
+}
+
+.all-on-4-6-counts__table tbody th,
+.all-on-4-6-comparison__table tbody th,
+.all-on-4-6-cost-period__table tbody th {
+    background: #F7F5F1;
+    color: var(--lower-black);
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.all-on-4-6-cost-period__table tbody th {
+    white-space: normal;
+}
+
+.all-on-4-6-cost-period__table tbody th span {
+    display: block;
+    margin-top: 4px;
+    color: #6B6460;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.all-on-4-6-counts__table tbody td:last-child,
+.all-on-4-6-cost-period__table tbody td {
+    color: var(--lower-gold);
+    font-weight: 600;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.all-on-4-6-comparison__table tbody td {
+    text-align: center;
+}
+
+.all-on-4-6-comparison__table tbody td:first-of-type {
+    background: #FBF7F0;
+}
+
+.all-on-4-6-counts__note,
+.all-on-4-6-comparison__note,
+.all-on-4-6-cost-period__note {
+    width: 100%;
+    max-width: 1042px;
+    margin: 16px auto 0;
+    color: var(--lower-white);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* 表の横スクロールヒント（SPのみ表示） */
+.all-on-4-6-scrollHint {
+    display: none;
+}
+
+/* =================================
+   メリット・デメリットの箇条書き
+================================= */
+.all-on-4-6-merits-demerits__points {
+    margin: 24px 2% 0;
+    padding: 0;
+    list-style: none;
+}
+
+.all-on-4-6-merits-demerits__points li {
+    position: relative;
+    padding: 0 0 0 30px;
+    color: var(--lower-black);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.all-on-4-6-merits-demerits__points li + li {
+    margin-top: 16px;
+}
+
+.all-on-4-6-merits-demerits__points li::before {
+    content: "";
+    position: absolute;
+    top: 0.55em;
+    left: 4px;
+    width: 12px;
+    height: 12px;
+    background: var(--lower-yellow);
+    transform: rotate(45deg);
+}
+
+/* =================================
+   当院が選ばれる理由
+================================= */
+.all-on-4-6-reasons__list {
+    width: 100%;
+    max-width: 1042px;
+    margin: 55px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+}
+
+.all-on-4-6-reasons__item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    padding: 18px 18px 22px;
+    background: var(--lower-gray);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.all-on-4-6-reasons__item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.all-on-4-6-reasons__image {
+    flex: 0 0 361px;
+    margin: 0;
+}
+
+.all-on-4-6-reasons__image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.all-on-4-6-reasons__body {
+    flex: 1;
+    min-width: 0;
+}
+
+.all-on-4-6-reasons__text {
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+#all-on-4-6-reasons .button {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 20px;
+}
+
+#all-on-4-6-reasons .btn__link {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.8rem 3.4rem 0.8rem 1.8rem;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+#all-on-4-6-reasons .btn__link::after {
+    right: 1.3rem;
+}
+
+#all-on-4-6-reasons .btn__link:hover::after {
+    right: 0.9rem;
+}
+
+/* =================================
+   他院で断られた方へ
+================================= */
+#all-on-4-6-refused .button,
+#all-on-4-6-counts .button {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+#all-on-4-6-refused .btn__link {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.9rem 4.2rem 0.9rem 2.2rem;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+#all-on-4-6-refused .btn__link::after {
+    right: 1.6rem;
+}
+
+#all-on-4-6-refused .btn__link:hover::after {
+    right: 1.1rem;
+}
+
+/* =================================
+   治療の流れ
+================================= */
+.all-on-4-6-flow__list {
+    width: 100%;
+    max-width: 1042px;
+    margin: 55px auto 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: none;
+}
+
+.all-on-4-6-flow__item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    padding: 24px 20px 24px;
+    background: #FFFEFE;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.all-on-4-6-flow__item + .all-on-4-6-flow__item {
+    margin-top: 44px;
+}
+
+/* ステップ間をつなぐ矢印 */
+.all-on-4-6-flow__item + .all-on-4-6-flow__item::before {
+    content: "";
+    position: absolute;
+    top: -32px;
+    left: 62px;
+    width: 0;
+    height: 0;
+    border-top: 14px solid var(--lower-yellow);
+    border-right: 11px solid transparent;
+    border-left: 11px solid transparent;
+}
+
+.all-on-4-6-flow__num {
+    flex: 0 0 84px;
+    margin: 0;
+    padding: 10px 0;
+    background: var(--lower-h2title-yellow);
+    color: var(--lower-white);
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+}
+
+.all-on-4-6-flow__num span {
+    display: block;
+    margin-top: 2px;
+    font-size: 26px;
+    letter-spacing: 0;
+}
+
+.all-on-4-6-flow__body {
+    flex: 1;
+    min-width: 0;
+}
+
+.all-on-4-6-flow__title {
+    position: relative;
+    margin: 0;
+    padding-left: 16px;
+    color: var(--lower-black);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.all-on-4-6-flow__title::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+    width: 4px;
+    height: calc(100% - 4px);
+    background: var(--lower-yellow);
+}
+
+.all-on-4-6-flow__text {
+    margin: 16px 0 0;
+    color: var(--lower-black);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* =================================
+   症例（カスタム投稿から出力）
+================================= */
+.all-on-4-6-cases__list {
+    width: 100%;
+    max-width: 1042px;
+    margin: 55px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.all-on-4-6-cases__item {
+    width: 100%;
+    padding: 24px 20px 20px;
+    background: #FFFEFE;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.all-on-4-6-cases__photos {
+    display: flex;
+    gap: 20px;
+    margin: 24px 2% 0;
+}
+
+.all-on-4-6-cases__photo {
+    flex: 1 1 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.all-on-4-6-cases__photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #ECEAE5;
+}
+
+.all-on-4-6-cases__photo figcaption {
+    margin-top: 8px;
+    color: var(--lower-gold);
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.all-on-4-6-cases__item .lower-case__table {
+    margin: 24px 2% 0;
+}
+
+#lower-case .all-on-4-6-cases__item .button {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#lower-case .all-on-4-6-cases__item .btn__link {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.8rem 3.4rem 0.8rem 1.8rem;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+#lower-case .all-on-4-6-cases__item .btn__link::after {
+    right: 1.3rem;
+}
+
+#lower-case .all-on-4-6-cases__item .btn__link:hover::after {
+    right: 0.9rem;
+}
+
+/* =================================
+   SP（既存セクションと同じ 767px 以下）
+================================= */
+@media screen and (max-width: 767px) {
+
+    #all-on-4-6-nav,
+    #all-on-4-6-worry,
+    #all-on-4-6-counts,
+    #all-on-4-6-reasons,
+    #all-on-4-6-cta-mid,
+    #all-on-4-6-cta-mid2,
+    #all-on-4-6-refused,
+    #all-on-4-6-flow,
+    #all-on-4-6-guarantee {
+        padding: 20px 2.7% 40px 2.7%;
+    }
+
+    #all-on-4-6-nav {
+        padding-top: 0;
+        padding-bottom: 28px;
+    }
+
+    .all-on-4-6-worry__lead,
+    .all-on-4-6-counts__lead,
+    .all-on-4-6-reasons__lead,
+    .all-on-4-6-refused__lead,
+    .all-on-4-6-flow__lead,
+    .all-on-4-6-guarantee__lead,
+    .all-on-4-6-cases__lead {
+        max-width: 350px;
+        margin-top: 40px;
+    }
+
+    .all-on-4-6-worry__lead p,
+    .all-on-4-6-counts__lead p,
+    .all-on-4-6-reasons__lead p,
+    .all-on-4-6-refused__lead p,
+    .all-on-4-6-flow__lead p,
+    .all-on-4-6-guarantee__lead p,
+    .all-on-4-6-cases__lead p {
+        font-size: 16px;
+        line-height: 1.75;
+        padding: 0 2%;
+    }
+
+    .all-on-4-6-counts__list,
+    .all-on-4-6-refused__list,
+    .all-on-4-6-guarantee__list,
+    .all-on-4-6-worry__list,
+    .all-on-4-6-reasons__list,
+    .all-on-4-6-flow__list,
+    .all-on-4-6-cases__list {
+        max-width: 350px;
+        margin-top: 24px;
+        gap: 24px;
+    }
+
+    .all-on-4-6-counts__item,
+    .all-on-4-6-refused__item,
+    .all-on-4-6-guarantee__item,
+    .all-on-4-6-worry__item,
+    .all-on-4-6-cases__item,
+    .all-on-4-6-types__points {
+        padding: 20px 10px;
+    }
+
+    .all-on-4-6-counts__text,
+    .all-on-4-6-refused__text,
+    .all-on-4-6-guarantee__text,
+    .all-on-4-6-worry__text,
+    .all-on-4-6-reasons__text,
+    .all-on-4-6-types__pointsText {
+        margin: 20px 5px 0;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    /* 目次 */
+    .all-on-4-6-nav__title {
+        font-size: 18px;
+    }
+
+    .all-on-4-6-nav__nav {
+        max-width: 350px;
+        margin-top: 16px;
+        padding: 10px 14px;
+    }
+
+    .all-on-4-6-nav__list {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .all-on-4-6-nav__item a {
+        padding: 12px 22px 12px 16px;
+        font-size: 16px;
+    }
+
+    /* お悩み */
+    .all-on-4-6-worry__list {
+        grid-template-columns: 1fr;
+    }
+
+    #all-on-4-6-worry .btn__link,
+    #all-on-4-6-reasons .btn__link,
+    #lower-case .all-on-4-6-cases__item .btn__link {
+        padding: 0.8rem 2.8rem 0.8rem 1.2rem;
+        font-size: 15px;
+    }
+
+    #all-on-4-6-reasons .button {
+        justify-content: center;
+    }
+
+    /* 表 */
+    .all-on-4-6-counts__tableWrap,
+    .all-on-4-6-comparison__tableWrap,
+    .all-on-4-6-cost-period__tableWrap {
+        max-width: 350px;
+        margin-top: 24px;
+        padding: 10px;
+    }
+
+    .all-on-4-6-counts__table,
+    .all-on-4-6-comparison__table {
+        min-width: 520px;
+        font-size: 16px;
+    }
+
+    /* 費用表は2列なので画面内に収める */
+    .all-on-4-6-cost-period__table {
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    .all-on-4-6-cost-period__table tbody td {
+        white-space: nowrap;
+    }
+
+    .all-on-4-6-scrollHint {
+        display: block;
+        width: 100%;
+        max-width: 350px;
+        margin: 24px auto -8px;
+        padding: 0 2%;
+        color: var(--lower-white);
+        font-size: 14px;
+        line-height: 1.6;
+        box-sizing: border-box;
+    }
+
+    .all-on-4-6-counts__table th,
+    .all-on-4-6-counts__table td,
+    .all-on-4-6-comparison__table th,
+    .all-on-4-6-comparison__table td,
+    .all-on-4-6-cost-period__table th,
+    .all-on-4-6-cost-period__table td {
+        padding: 10px 10px;
+    }
+
+    .all-on-4-6-cost-period__caption {
+        font-size: 16px;
+        padding-bottom: 10px;
+    }
+
+    .all-on-4-6-cost-period__table tbody th span {
+        font-size: 14px;
+    }
+
+    .all-on-4-6-counts__note,
+    .all-on-4-6-comparison__note,
+    .all-on-4-6-cost-period__note {
+        max-width: 350px;
+        padding: 0 2%;
+        font-size: 14px;
+    }
+
+    /* メリット・デメリット */
+    .all-on-4-6-merits-demerits__points {
+        margin: 20px 5px 0;
+    }
+
+    .all-on-4-6-merits-demerits__points li {
+        padding-left: 24px;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .all-on-4-6-merits-demerits__points li + li {
+        margin-top: 12px;
+    }
+
+    .all-on-4-6-merits-demerits__points li::before {
+        top: 0.65em;
+        width: 9px;
+        height: 9px;
+    }
+
+    /* 選ばれる理由 */
+    .all-on-4-6-reasons__item,
+    .all-on-4-6-reasons__item:nth-child(even) {
+        display: block;
+        padding: 16px 12px 18px;
+    }
+
+    .all-on-4-6-reasons__image {
+        width: 100%;
+        margin: 0 0 18px;
+    }
+
+    /* 治療の流れ */
+    .all-on-4-6-flow__item {
+        display: block;
+        padding: 18px 12px 20px;
+    }
+
+    .all-on-4-6-flow__item + .all-on-4-6-flow__item {
+        margin-top: 34px;
+    }
+
+    .all-on-4-6-flow__item + .all-on-4-6-flow__item::before {
+        top: -26px;
+        left: 50%;
+        margin-left: -11px;
+        border-top-width: 12px;
+    }
+
+    .all-on-4-6-flow__num {
+        display: inline-block;
+        width: 72px;
+        padding: 6px 0;
+        font-size: 12px;
+    }
+
+    .all-on-4-6-flow__num span {
+        font-size: 20px;
+    }
+
+    .all-on-4-6-flow__body {
+        margin-top: 14px;
+    }
+
+    .all-on-4-6-flow__title {
+        font-size: 18px;
+    }
+
+    .all-on-4-6-flow__text {
+        margin-top: 12px;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    /* 症例 */
+    .all-on-4-6-cases__photos {
+        gap: 10px;
+        margin: 20px 5px 0;
+    }
+
+    .all-on-4-6-cases__photo figcaption {
+        font-size: 14px;
+    }
+
+    .all-on-4-6-cases__item .lower-case__table {
+        margin: 20px 5px 0;
+    }
+}
+
+/* =================================
+   タブレット（768px - 1024px）
+================================= */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    #all-on-4-6-nav,
+    #all-on-4-6-worry,
+    #all-on-4-6-counts,
+    #all-on-4-6-reasons,
+    #all-on-4-6-cta-mid,
+    #all-on-4-6-cta-mid2,
+    #all-on-4-6-refused,
+    #all-on-4-6-flow,
+    #all-on-4-6-guarantee {
+        padding: 24px 8.5% 80px 8.5%;
+    }
+
+    #all-on-4-6-nav {
+        padding-top: 0;
+        padding-bottom: 48px;
+    }
+
+    .all-on-4-6-worry__lead,
+    .all-on-4-6-counts__lead,
+    .all-on-4-6-reasons__lead,
+    .all-on-4-6-refused__lead,
+    .all-on-4-6-flow__lead,
+    .all-on-4-6-guarantee__lead,
+    .all-on-4-6-cases__lead {
+        max-width: 760px;
+        margin-top: 56px;
+    }
+
+    .all-on-4-6-counts__list,
+    .all-on-4-6-refused__list,
+    .all-on-4-6-guarantee__list,
+    .all-on-4-6-worry__list,
+    .all-on-4-6-reasons__list,
+    .all-on-4-6-flow__list,
+    .all-on-4-6-cases__list {
+        max-width: 760px;
+        margin-top: 40px;
+        gap: 36px;
+    }
+
+    .all-on-4-6-counts__tableWrap,
+    .all-on-4-6-comparison__tableWrap,
+    .all-on-4-6-cost-period__tableWrap {
+        max-width: 760px;
+        margin-top: 40px;
+    }
+
+    .all-on-4-6-counts__note,
+    .all-on-4-6-comparison__note,
+    .all-on-4-6-cost-period__note {
+        max-width: 760px;
+    }
+
+    .all-on-4-6-nav__title,
+    .all-on-4-6-nav__nav {
+        max-width: 760px;
+    }
+
+    .all-on-4-6-nav__list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0 24px;
+    }
+
+    .all-on-4-6-types__points {
+        max-width: 760px;
+        margin-top: 40px;
+        padding: 22px 20px 24px;
+    }
+
+    .all-on-4-6-worry__list {
+        grid-template-columns: 1fr;
+    }
+
+    .all-on-4-6-reasons__item,
+    .all-on-4-6-reasons__item:nth-child(even) {
+        display: block;
+        padding: 22px 20px 24px;
+    }
+
+    .all-on-4-6-reasons__image {
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto 20px;
+    }
+
+    #all-on-4-6-reasons .button {
+        justify-content: center;
+    }
+
+    .all-on-4-6-flow__item {
+        gap: 20px;
+        padding: 22px 18px;
+    }
+
+    .all-on-4-6-flow__item + .all-on-4-6-flow__item::before {
+        left: 54px;
+    }
+}
